@@ -1,0 +1,2 @@
+# Replace this value with a globally unique S3 bucket name.
+bucket_name = "example-org-iac-dev-artifacts-123456789012-us-east-1"

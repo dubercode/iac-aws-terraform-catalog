@@ -1,0 +1,25 @@
+
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadTerraformExecutionRole",
+      "Effect": "Allow",
+      "Action": [
+        "iam:GetRole",
+        "iam:ListAttachedRolePolicies"
+      ],
+      "Resource": "arn:aws:iam::116981800139:role/iac-terraform-dev-role"
+    },
+    {
+      "Sid": "ReadBootstrapUserPoliciesAndMFA",
+      "Effect": "Allow",
+      "Action": [
+        "iam:ListAttachedUserPolicies",
+        "iam:ListUserPolicies",
+        "iam:ListMFADevices"
+      ],
+      "Resource": "arn:aws:iam::116981800139:user/iac-bootstrap-user"
+    }
+  ]
+}
